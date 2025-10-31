@@ -1,0 +1,70 @@
+/* ======================================================
+   YouTube Declutter — Complete Instant Hide CSS
+   ====================================================== */
+
+/* Home feed */
+.declutter-hide-home ytd-browse[page-subtype="home"] ytd-rich-grid-renderer {
+  display: none !important;
+}
+
+/* Sidebar - Only hide the left sidebar (#guide), NOT the top header */
+.declutter-hide-sidebar #guide {
+  display: none !important;
+}
+
+/* Secondary sidebar (right side recommendations on watch page) */
+.declutter-hide-sidebar #secondary {
+  display: none !important;
+}
+
+/* Comments */
+.declutter-hide-comments #comments {
+  display: none !important;
+}
+
+/* Header/Navbar - YouTube masthead (logo, search bar, buttons) */
+/* .declutter-hide-header #masthead,
+.declutter-hide-header ytd-masthead,
+.declutter-hide-header #masthead-container {
+  display: none !important;
+} */
+
+/* ========================================================
+   SHORTS - Complete Removal (All Contexts)
+   ======================================================== */
+/* .declutter-hide-shorts ytd-reel-shelf-renderer,
+.declutter-hide-shorts ytd-reel-item-renderer,
+.declutter-hide-shorts ytd-reel-video-renderer,
+.declutter-hide-shorts ytd-rich-shelf-renderer[is-shorts],
+.declutter-hide-shorts ytd-rich-shelf-renderer:has(a[href*="/shorts/"]),
+.declutter-hide-shorts ytd-rich-item-renderer:has(a[href*="/shorts/"]),
+.declutter-hide-shorts ytd-grid-video-renderer:has(a[href*="/shorts/"]),
+.declutter-hide-shorts tp-yt-paper-tab[tab-title="Shorts"],
+.declutter-hide-shorts ytd-guide-entry-renderer[title="Shorts"],
+.declutter-hide-shorts ytd-mini-guide-entry-renderer[aria-label="Shorts"] {
+  display: none !important;
+} */
+
+/* ========================================================
+   SHORTS - Complete Removal (All Contexts)
+   ======================================================== */
+.declutter-hide-shorts ytd-reel-shelf-renderer,
+.declutter-hide-shorts ytd-reel-item-renderer,
+.declutter-hide-shorts ytd-reel-video-renderer,
+.declutter-hide-shorts ytd-rich-shelf-renderer[is-shorts],
+.declutter-hide-shorts ytd-rich-shelf-renderer:has(a[href*="/shorts/"]),
+.declutter-hide-shorts ytd-rich-item-renderer a[href*="/shorts/"],
+.declutter-hide-shorts ytd-grid-video-renderer a[href*="/shorts/"],
+.declutter-hide-shorts a[href*="/shorts/"],
+.declutter-hide-shorts #endpoint[href*="/shorts/"],
+.declutter-hide-shorts ytd-guide-entry-renderer[title="Shorts"],
+.declutter-hide-shorts ytd-mini-guide-entry-renderer[aria-label="Shorts"],
+.declutter-hide-shorts tp-yt-paper-tab[tab-title="Shorts"],
+.declutter-hide-shorts a[title="Shorts"],
+.declutter-hide-shorts
+  ytd-reel-shelf-renderer.style-scope.ytd-item-section-renderer,
+.declutter-hide-shorts ytd-reel-shelf-renderer.style-scope.ytd-browse,
+.declutter-hide-shorts
+  ytd-rich-shelf-renderer.style-scope.ytd-rich-grid-renderer {
+  display: none !important;
+}
